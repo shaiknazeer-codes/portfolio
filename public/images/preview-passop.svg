@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" rx="12" fill="#1B1B1B"/>
+  <rect x="0.5" y="0.5" width="639" height="419" rx="11.5" stroke="#E8E4DE" stroke-opacity="0.12"/>
+  <text x="40" y="64" fill="#C4713B" font-family="monospace" font-size="12">PASSWORD MANAGER / VAULT</text>
+  <rect x="40" y="100" width="268" height="44" rx="6" fill="#141414" stroke="#E8E4DE" stroke-opacity="0.12"/>
+  <rect x="332" y="100" width="268" height="44" rx="6" fill="#141414" stroke="#E8E4DE" stroke-opacity="0.12"/>
+  <rect x="40" y="168" width="560" height="200" rx="8" fill="#141414" stroke="#E8E4DE" stroke-opacity="0.1"/>
+  <rect x="64" y="196" width="140" height="10" rx="2" fill="#E8E4DE"/>
+  <rect x="260" y="196" width="160" height="10" rx="2" fill="#A39E96"/>
+  <rect x="480" y="192" width="88" height="20" rx="4" fill="#C4713B" fill-opacity="0.25"/>
+  <line x1="64" y1="234" x2="576" y2="234" stroke="#E8E4DE" stroke-opacity="0.08"/>
+  <rect x="64" y="258" width="160" height="10" rx="2" fill="#E8E4DE"/>
+  <rect x="260" y="258" width="140" height="10" rx="2" fill="#A39E96"/>
+  <line x1="64" y1="296" x2="576" y2="296" stroke="#E8E4DE" stroke-opacity="0.08"/>
+  <rect x="64" y="320" width="120" height="10" rx="2" fill="#E8E4DE"/>
+  <rect x="260" y="320" width="180" height="10" rx="2" fill="#A39E96"/>
+</svg>

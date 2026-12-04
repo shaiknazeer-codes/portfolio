@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" fill="none">
+  <rect width="640" height="420" rx="12" fill="#1B1B1B"/>
+  <rect x="0.5" y="0.5" width="639" height="419" rx="11.5" stroke="#E8E4DE" stroke-opacity="0.12"/>
+  <text x="40" y="64" fill="#C4713B" font-family="monospace" font-size="12">TODO LIST / TASK FLOW</text>
+  <rect x="40" y="100" width="560" height="48" rx="8" fill="#141414" stroke="#C4713B" stroke-opacity="0.4"/>
+  <rect x="40" y="172" width="560" height="52" rx="8" fill="#222222"/>
+  <circle cx="72" cy="198" r="10" fill="#C4713B"/>
+  <rect x="100" y="193" width="260" height="10" rx="2" fill="#E8E4DE"/>
+  <rect x="40" y="238" width="560" height="52" rx="8" fill="#222222"/>
+  <circle cx="72" cy="264" r="10" stroke="#A39E96" stroke-width="2"/>
+  <rect x="100" y="259" width="310" height="10" rx="2" fill="#E8E4DE" fill-opacity="0.8"/>
+  <rect x="40" y="304" width="560" height="52" rx="8" fill="#222222"/>
+  <circle cx="72" cy="330" r="10" stroke="#A39E96" stroke-width="2"/>
+  <rect x="100" y="325" width="210" height="10" rx="2" fill="#E8E4DE" fill-opacity="0.8"/>
+</svg>

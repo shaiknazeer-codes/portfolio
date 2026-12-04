@@ -1,0 +1,25 @@
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+let registered = false;
+
+export function ensureGsapRegistered() {
+  if (typeof window === "undefined") return;
+  if (!registered) {
+    gsap.registerPlugin(ScrollTrigger);
+    registered = true;
+  }
+}
+
+export function prefersReducedMotion(): boolean {
+  if (typeof window === "undefined") return false;
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+export function refreshScrollTrigger() {
+  if (typeof window === "undefined") return;
+  ensureGsapRegistered();
+  ScrollTrigger.refresh();
+}
+
+export { gsap, ScrollTrigger };

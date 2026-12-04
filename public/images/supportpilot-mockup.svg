@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" fill="none">
+  <rect width="1200" height="760" rx="16" fill="#181818"/>
+  <rect x="0.5" y="0.5" width="1199" height="759" rx="15.5" stroke="#E8E4DE" stroke-opacity="0.1"/>
+  <!-- Window Chrome -->
+  <rect width="1200" height="48" rx="16" fill="#1F1F1F"/>
+  <circle cx="28" cy="24" r="5" fill="#E8E4DE" fill-opacity="0.22"/>
+  <circle cx="48" cy="24" r="5" fill="#E8E4DE" fill-opacity="0.22"/>
+  <circle cx="68" cy="24" r="5" fill="#E8E4DE" fill-opacity="0.22"/>
+  <rect x="460" y="14" width="280" height="20" rx="4" fill="#141414"/>
+  <text x="600" y="28" text-anchor="middle" fill="#A39E96" font-family="monospace" font-size="11">supportpilot-ai / workspace</text>
+  <!-- Sidebar -->
+  <rect x="0" y="48" width="250" height="712" fill="#151515"/>
+  <line x1="250" y1="48" x2="250" y2="760" stroke="#E8E4DE" stroke-opacity="0.08"/>
+  <rect x="24" y="76" width="140" height="14" rx="3" fill="#C4713B"/>
+  <rect x="24" y="122" width="202" height="52" rx="6" fill="#1F1F1F" stroke="#C4713B" stroke-opacity="0.4"/>
+  <rect x="38" y="136" width="120" height="10" rx="2" fill="#E8E4DE"/>
+  <rect x="38" y="154" width="160" height="8" rx="2" fill="#A39E96" fill-opacity="0.5"/>
+  <rect x="24" y="188" width="202" height="52" rx="6" fill="#1A1A1A"/>
+  <rect x="38" y="202" width="100" height="10" rx="2" fill="#E8E4DE" fill-opacity="0.7"/>
+  <rect x="38" y="220" width="140" height="8" rx="2" fill="#A39E96" fill-opacity="0.35"/>
+  <rect x="24" y="254" width="202" height="52" rx="6" fill="#1A1A1A"/>
+  <rect x="38" y="268" width="130" height="10" rx="2" fill="#E8E4DE" fill-opacity="0.7"/>
+  <rect x="38" y="286" width="110" height="8" rx="2" fill="#A39E96" fill-opacity="0.35"/>
+  <!-- Main Chat Area -->
+  <rect x="290" y="84" width="180" height="12" rx="3" fill="#A39E96" fill-opacity="0.5"/>
+  <rect x="290" y="106" width="320" height="18" rx="3" fill="#E8E4DE"/>
+  <!-- User Bubble -->
+  <rect x="580" y="164" width="560" height="88" rx="10" fill="#222222"/>
+  <rect x="608" y="188" width="460" height="10" rx="2" fill="#E8E4DE" fill-opacity="0.85"/>
+  <rect x="608" y="210" width="340" height="10" rx="2" fill="#E8E4DE" fill-opacity="0.6"/>
+  <!-- AI Response Card -->
+  <rect x="290" y="282" width="640" height="220" rx="10" fill="#1C1917" stroke="#C4713B" stroke-opacity="0.35"/>
+  <rect x="318" y="308" width="110" height="20" rx="10" fill="#C4713B" fill-opacity="0.2"/>
+  <text x="373" y="322" text-anchor="middle" fill="#C4713B" font-family="monospace" font-size="10">AI PILOT</text>
+  <rect x="318" y="346" width="540" height="10" rx="2" fill="#E8E4DE" fill-opacity="0.9"/>
+  <rect x="318" y="368" width="510" height="10" rx="2" fill="#E8E4DE" fill-opacity="0.75"/>
+  <rect x="318" y="390" width="480" height="10" rx="2" fill="#E8E4DE" fill-opacity="0.75"/>
+  <rect x="318" y="424" width="220" height="44" rx="6" fill="#262626"/>
+  <rect x="334" y="441" width="140" height="10" rx="2" fill="#C4713B"/>
+  <!-- Input Bar -->
+  <rect x="290" y="660" width="850" height="60" rx="10" fill="#1F1F1F" stroke="#E8E4DE" stroke-opacity="0.12"/>
+  <rect x="316" y="685" width="280" height="10" rx="2" fill="#A39E96" fill-opacity="0.4"/>
+  <rect x="1040" y="672" width="84" height="36" rx="6" fill="#C4713B"/>
+</svg>
